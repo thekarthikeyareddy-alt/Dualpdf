@@ -8,6 +8,7 @@
     <application
         android:label="DualPdf"
         android:largeHeap="true"
+        android:hardwareAccelerated="true"
         android:icon="@android:drawable/ic_menu_gallery"
         android:banner="@android:drawable/ic_menu_gallery"
         android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
