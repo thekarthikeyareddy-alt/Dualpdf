@@ -284,7 +284,7 @@ public class MainActivity extends Activity {
             invalidate();
         }
 
-        void release() {
+            void destroy() {
             closeDoc();
             exec.shutdown();
         }
