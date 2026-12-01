@@ -782,7 +782,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        for (PdfView v : views) v.release();
+               for (PdfView v : views) v.destroy();
     }
 
     void toast(String s) { Toast.makeText(this, s, Toast.LENGTH_SHORT).show(); }
